@@ -5,32 +5,123 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Curator</title>
+
 </head>
 
 <body>
   <!-- header section -->
-  <header>
-    <nav>
 
+  <header class="site-header">
+    <nav class="navbar">
       <!-- Logo -->
-      <div>
+      <div class="logo">
         <h1>Curator</h1>
       </div>
 
       <!-- Navigation Links   -->
-      <ul>
-        <li><a href="#projects">Projects</a></li>
+      <ul class="nav-links">
+        <li><a href="#projects" class="active">Projects</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
 
-      <div>
+      <!-- Icon -->
+      <div class="nav-icon">
         <a href="#">
           <img src="images/Icon.png" alt="Curator Icon">
         </a>
       </div>
     </nav>
   </header>
+
+
+  <!-- Main Section -->
+  <main>
+    <!-- hero section -->
+    <section class="hero">
+
+      <p class="hero-label">PRODUCT DESIGNER & DIGITAL CURATOR</p>
+      <h2 class="hero-title">
+        Crafting digital experiences that balance utility with artistic intent.
+      </h2>
+
+      <p class="hero-description">
+        I build editorial-grade interfaces for high-growth startups, focusing on minimalist aesthetics and tactile
+        digital depth.
+      </p>
+
+
+      <div class="hero-actions">
+        <a href="#" class="btn btn-primary">
+          View Selected Works
+          <img src="images/right-arrow.png" alt="Right Arrow">
+        </a>
+        <a href="#" class="btn btn-secondary">Download CV</a>
+      </div>
+    </section>
+
+
+    <section class="projects">
+      <div class="section-header">
+        <div>
+          <h2>Selected Projects</h2>
+          <p>2022 - PRESENT</p>
+        </div>
+
+        <p class="scroll-text">Scroll to explore</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card project-wide">
+          <img src="images/aura-banking.png" alt="Aura Banking App">
+          <h3>Aura Banking</h3>
+          <p>Fintech - UI/UX Design</p>
+        </article>
+
+        <article class="project-card project-small">
+          <img src="images/nirvana-web.png" alt="Nirvana Web App">
+          <h3>Nirvana Web</h3>
+          <p>Branding - Web Design</p>
+        </article>
+
+
+        <article class="project-card project-small">
+          <img src="images/mono-identity.png" alt="Mono Identity">
+          <h3>Mono Identity</h3>
+          <p>Strategy - Visual Identity</p>
+        </article>
+
+
+
+        <article class="project-card project-wide">
+          <img src="images/vortex-sass.png" alt="Vortex SaaS Dashboard">
+          <h3>Vortex Sass</h3>
+          <p>Product Strategy - Dashboard Design</p>
+        </article>
+      </div>
+    </section>
+
+
+    <section class="contact">
+      <h2 classs="contact-title">Let's build the future of your product together.</h2>
+      <p class="contact-text">Currently accepting new projects for Q3 2024.</p>
+      <a href="mailto:hello@curator.com" class="contact-email">hello@curator.com</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-text">&copy; 2024 Curator Portfolio. All rights reserved.</p>
+
+    <button>Back to Top</button>
+
+    <nav class="footer-nav">
+      <ul class="footer-links">
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">Dribbble</a></li>
+        <li><a href="#">Read.CV</a></li>
+      </ul>
+    </nav>
+  </footer>
 </body>
 
 </html>
